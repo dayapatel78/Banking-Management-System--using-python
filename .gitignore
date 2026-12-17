@@ -1,0 +1,4 @@
+bank_data.json
+__pycache__/
+.ipynb_checkpoints/
+.env
